@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "midterm_exam",
+    "slug": "midterm_exam",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android", "ios", "web"]
+  }
+}
